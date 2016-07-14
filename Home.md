@@ -12,6 +12,7 @@ So I have no idea what is wrong.
 `#pragma strict
 
 var rotationSpeed = 100;
+
 var jumpHeight = 8;
 
 private var isFalling = false;
