@@ -1,5 +1,4 @@
 Welcome to the Make-a-Game wiki!
-
 Am using unity 5.3.5, windows 10, to make a game.
 
 But this code not working as it should.
