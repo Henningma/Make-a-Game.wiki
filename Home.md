@@ -1,4 +1,7 @@
-Welcome to the Make-a-Game wiki!
+# Welcome to the Make a Game    wiki!
+
+[Brackeys Video Course](https://www.youtube.com/watch?v=g5QFW12utdU)
+
 
 Am using unity 5.3.5, windows 10, to make a game.
 
